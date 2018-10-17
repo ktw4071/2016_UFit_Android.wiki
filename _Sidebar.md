@@ -14,4 +14,4 @@
 * GPS
 * Image upload
 * HttpConnection REST
-* Chatting
+* Messaging
