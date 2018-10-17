@@ -2,8 +2,7 @@
 * [Classes (Java)](https://github.com/ktw4071/2016_UFit_Android/tree/master/UFit/src/main/java/kr/co/team/LKLH/ufit)
 * [Layout (XML)](https://github.com/ktw4071/2016_UFit_Android/tree/master/UFit/src/main/res/layout)
 
-**External Links**
-* [Youtube](https://youtu.be/PlYo801nNbA)
+
 
 **Documentation**
 * [Database Scheme](https://github.com/ktw4071/2016_UFit_Android/blob/master/UFit_db.png)
@@ -22,3 +21,6 @@
 * Image upload
 * HttpConnection REST
 * Messaging
+
+**External Links**
+* [Youtube](https://youtu.be/PlYo801nNbA)
