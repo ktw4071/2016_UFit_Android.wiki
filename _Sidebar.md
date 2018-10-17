@@ -8,7 +8,7 @@
 **Documentation**
 * [Database](https://github.com/ktw4071/2016_UFit_Android/blob/master/UFit_db.png)
 * [HTTP Protocol](https://docs.google.com/spreadsheets/d/1gzalDNXtcyN8IKo7l171WNfoaHJw5Hdp1b2C1I_L8SI/edit?usp=sharing)
-
+* [HTTP Protocol Example](https://docs.google.com/spreadsheets/d/1V9GsiR9J2jUU_-dLdGLJCzE-Kc1yJl2Bvrshkkw01KM/edit?usp=sharing)
 
 **Features**
 * Calendar
