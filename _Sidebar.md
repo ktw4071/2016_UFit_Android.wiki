@@ -5,9 +5,13 @@
 
 **Features**
 
-* How to make calendar?
+* Calendar
    1. [Fragment](https://github.com/ktw4071/2016_UFit_Android/blob/master/UFit/src/main/java/kr/co/team/LKLH/ufit/CalendarFragment.java)
    2. [FragmentPagerAdapter](https://github.com/ktw4071/2016_UFit_Android/blob/master/UFit/src/main/java/kr/co/team/LKLH/ufit/CalendarFragmentPagerAdapter.java)
    3. [Viewpager](https://github.com/ktw4071/2016_UFit_Android/blob/master/UFit/src/main/java/kr/co/team/LKLH/ufit/UFitMainActivity.java)
 
-* How to make 
+* Graphs
+* OAuth 2.0
+* GPS
+* Image upload
+* HttpConnection REST
