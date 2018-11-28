@@ -24,3 +24,4 @@
 
 **External Links**
 * [Youtube](https://youtu.be/PlYo801nNbA)
+* [UI Guide](https://drive.google.com/open?id=0B46ZHWZy8T7kRWpTWEozNzdHYVU)
