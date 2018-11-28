@@ -13,3 +13,4 @@
 
 4. Make a RecyclerView(Daily cell)
 
+![Recyclerview](https://firebasestorage.googleapis.com/v0/b/vuejs-beea9.appspot.com/o/recyclerview.jpg?alt=media&token=91a53f88-fe29-47ae-8c62-89e0ff48b67c)
